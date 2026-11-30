@@ -30,7 +30,7 @@ OPZIONALI = {
     "mc3.v0.2.8.PUBLIC.maf.gz": "the full MC3 call set (download; see source_data/README.md)",
     "Cosmic_CancerGeneCensus_v104_GRCh37.tsv.gz": "Cancer Gene Census (download under academic licence)",
 }
-RISULTATI = ["exome_gene.csv", "Figure1_source_data.csv", "exome_class_dnds.csv",
+RISULTATI = ["exome_gene.csv", "Figure2_source_data.csv", "exome_class_dnds.csv",
              "cgc_by_class.csv", "power_by_gene.csv", "per_type_class.csv",
              "genemuts.csv"]
 LISTE = ["glycosyltransferase.txt", "Golgi_control_layer.txt", "kinase.txt",
@@ -90,7 +90,7 @@ def main():
     rebuild = ok.get("mc3.v0.2.8.PUBLIC.maf.gz", False)
     census = ok.get("Cosmic_CancerGeneCensus_v104_GRCh37.tsv.gz", False)
 
-    print("  1. REDRAW the figures            %s" % ("YES  -> python fig1_exome.py ; python figS1.py"
+    print("  1. REDRAW the figures            %s" % ("YES  -> python fig2_exome.py ; python figS2.py"
                                                      if redraw else "no, shipped results incomplete"))
     print("  2. REANALYSE from exome_filt.tsv %s" % ("YES  -> Rscript run_dndscv.R  (~50 min, ~6 GB RAM)"
                                                      if reanalyse else "no, exome_filt.tsv missing or unverified"))
@@ -98,7 +98,7 @@ def main():
                                                      if rebuild else "no, download the MC3 MAF first (python get_mc3.py)"))
     print("     rebuild Census annotation     %s" % ("YES  -> python build_source_data.py ..."
                                                      if census else "no, needs the COSMIC release; the shipped\n"
-                                                     "                                      Figure1_source_data.csv and cgc_by_class.csv\n"
+                                                     "                                      Figure2_source_data.csv and cgc_by_class.csv\n"
                                                      "                                      already carry that annotation, so every\n"
                                                      "                                      figure panel can be made without it"))
     print()
