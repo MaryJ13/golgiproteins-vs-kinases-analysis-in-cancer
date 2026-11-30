@@ -2,7 +2,7 @@
 """
 build_kinase_classes.py
 
-Turns the parsed KinHub table into the two kinase classes used in Figure 1.
+Turns the parsed KinHub table into the two kinase classes used in Figure 2.
 
     python build_kinase_classes.py kinhub_parsed.csv exome_gene.csv \
         glycosyltransferase.txt Golgi_control_layer.txt
