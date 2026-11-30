@@ -52,7 +52,7 @@ remotes::install_github("im3sanger/dndscv",
 string has been `0.0.1.0` since 2019 while the code has continued to change —
 the commit above is dated 25 August 2026 and adds a `tryCatch` around the
 likelihood-ratio p value in `globaldnds`, which is one of the quantities
-Figure 1D reports. Installing the package without `ref` gives whatever is
+Figure 2D reports. Installing the package without `ref` gives whatever is
 current and may not reproduce these numbers.
 
 The package also ships its own coding-sequence reference,
