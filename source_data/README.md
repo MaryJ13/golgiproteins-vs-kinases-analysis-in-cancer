@@ -115,7 +115,7 @@ and `MUTATION_TYPES`, never a coordinate. **The GRCh37 file alone is
 sufficient**; the GRCh38 one was used only as a cross-check.
 
 **Needed only by `build_source_data.py`.** Its outputs —
-`Figure1_source_data.csv` and `cgc_by_class.csv`, which carry the Census
+`Figure2_source_data.csv` and `cgc_by_class.csv`, which carry the Census
 annotation for the 984 class genes — are in `results/`, so every panel of both
 figures can be produced without this download. You need it only to regenerate
 that annotation from the database itself.
