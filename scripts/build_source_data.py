@@ -12,7 +12,7 @@ Input : exome_gene.csv   -- dNdScv sel_cv, all 20,091 reference genes
         the four class .txt files, in the same directory
         the COSMIC Census TSV (gzipped, as downloaded)
 
-Output: Figure1_source_data.csv  -- one row per class gene; Supplementary S1
+Output: Figure2_source_data.csv  -- one row per class gene; Supplementary S2
         cgc_by_class.csv         -- Census counts by class and mechanism,
                                     which is panel C
 
@@ -124,7 +124,7 @@ def main():
     out["CGC_role"] = out.gene.map(cgc["ROLE_IN_CANCER"])
 
     out = out.sort_values(["gene_class", "q_global"])
-    p = os.path.join(d, "Figure1_source_data.csv")
+    p = os.path.join(d, "Figure2_source_data.csv")
     out.to_csv(p, index=False)
     print("%d genes -> %s" % (len(out), p))
 
