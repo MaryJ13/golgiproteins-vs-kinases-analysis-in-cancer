@@ -30,7 +30,7 @@ BASI = {"A", "C", "G", "T"}
 
 
 def trova():
-    for d in (".", "fig1", "..", os.path.expanduser("~")):
+    for d in (".", "fig2", "..", os.path.expanduser("~")):
         p = os.path.join(d, MAF)
         if os.path.exists(p):
             return p
