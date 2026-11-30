@@ -202,7 +202,7 @@ while its code has.
 | `run_dndscv.R` | `exome_filt.tsv`, class lists | `exome_gene.csv`, `exome_class_dnds.csv`, `genemuts.csv` *(included)* |
 | `assign_tumour_type.py` | `exome_filt.tsv`, `tss.tsv` | `mut_tipo.tsv` |
 | `per_type.R` | `mut_tipo.tsv`, class lists | `per_type_*.csv` *(included)* |
-| `build_source_data.py` | `exome_gene.csv`, **COSMIC** | `Figure1_source_data.csv`, `cgc_by_class.csv` *(included)* |
+| `build_source_data.py` | `exome_gene.csv`, **COSMIC** | `Figure2_source_data.csv`, `cgc_by_class.csv` *(included)* |
 | `power2.py` | `genemuts.csv`, `exome_gene.csv` | `power_by_gene.csv` *(included)* |
 | `fig2_exome.py`, `figS2.py` | the CSVs above | the two figures |
 
