@@ -12,7 +12,7 @@ Input : exome_gene.csv   -- dNdScv sel_cv, all 20,091 reference genes
         the four class .txt files, in the same directory
         the COSMIC Census TSV (gzipped, as downloaded)
 
-Output: Figure2_source_data.csv  -- one row per class gene; Supplementary S2
+Output: Figure2_source_data.csv  -- one row per class gene; Supplementary S1
         cgc_by_class.csv         -- Census counts by class and mechanism,
                                     which is panel C
 
