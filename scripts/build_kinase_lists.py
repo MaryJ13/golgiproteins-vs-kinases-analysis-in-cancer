@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Build kinhub_parsed.csv from the KinHub table. The .txt lists written here are 
-preliminary; the final classes come from build_kinase_classes.py.
+preliminary\temporary; the final classes come from build_kinase_classes.py.
 
 KinHub (http://www.kinhub.org/kinases.html) is the Manning kinome with HGNC
 symbols attached. The site is HTTP-only and awkward to scrape, so this script
@@ -137,20 +137,21 @@ def main():
     kinases = sorted(r["symbol"] for r in rows if r["symbol"] not in set(rtk))
 
     # Golgi genes win: a GolgiSet gene must not also serve as a control.
-    golgi = set()
-    for f in ("genes_glycosyltransferases.txt", "genes_golgi_control_layer.txt"):
-        p = Path(args.genedir) / f
-        if p.exists():
-            golgi |= {l.strip() for l in p.read_text().splitlines()
-                      if l.strip() and not l.startswith("#")}
-    clash = sorted((set(kinases) | set(rtk)) & golgi)
-    if clash:
-        print(f"{len(clash)} gene(s) are in both the GolgiSet and the kinome: "
-              f"{', '.join(clash)}")
-        print("Dropped from the kinase classes so the four classes stay disjoint.")
-        kinases = [g for g in kinases if g not in golgi]
-        rtk = [g for g in rtk if g not in golgi]
-
+    #golgi = set()
+    #for f in ("glycosyltransferases.txt", "Golgi_control_layer.txt"):
+    #    p = Path(args.genedir) / f
+    #    if p.exists():
+    #        golgi |= {l.strip() for l in p.read_text().splitlines()
+    #                  if l.strip() and not l.startswith("#")}
+    #clash = sorted((set(kinases) | set(rtk)) & golgi)
+    #if clash:
+    #   print(f"{len(clash)} gene(s) are in both the GolgiSet and the kinome: "
+    #          f"{', '.join(clash)}")
+    #    print("Dropped from the kinase classes so the four classes stay disjoint.")
+    #    kinases = [g for g in kinases if g not in golgi]
+    #    rtk = [g for g in rtk if g not in golgi]
+    
+## Temporary files
     hdr_k = (f"# Protein kinases from KinHub ({args.pdf}), receptor tyrosine "
              f"kinases excluded.\n"
              f"# Receptor Ser/Thr kinases (TGFBR, BMPR, ACVR) and guanylate "
@@ -159,9 +160,9 @@ def main():
     hdr_r = (f"# Receptor tyrosine kinases: KinHub TK group minus the "
              f"non-receptor families\n"
              f"# ({', '.join(sorted(NON_RECEPTOR_TK))}).\n")
-    Path(args.genedir, "genes_kinases.txt").write_text(
+    Path(args.genedir, "kinases.txt").write_text(
         hdr_k + "\n".join(kinases) + "\n")
-    Path(args.genedir, "genes_rtk.txt").write_text(
+    Path(args.genedir, "rtk.txt").write_text(
         hdr_r + "\n".join(rtk) + "\n")
 
     import csv
@@ -172,8 +173,8 @@ def main():
                                                 r["symbol"])))
 
     print(f"\n{len(rows)} unique kinases parsed")
-    print(f"  genes_rtk.txt      {len(rtk)}")
-    print(f"  genes_kinases.txt  {len(kinases)}")
+    print(f"  rtk.txt      {len(rtk)}")
+    print(f"  kinases.txt  {len(kinases)}")
     print(f"  kinhub_parsed.csv  full table with group and family")
     if len(rtk) != 58:
         print(f"\n! {len(rtk)} RTKs, expected 58. Check the Family column in "
