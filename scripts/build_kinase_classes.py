@@ -14,7 +14,7 @@ Input : kinhub_parsed.csv  -- symbol, xname, group, family
                               reference knows
         the two Golgi lists -- to enforce disjointness
 
-Output: kinase.txt                    -- 434 symbols
+Output: kinase.txt                    -- 435 symbols
         receptor_tyrosine_kinase.txt  --  51 symbols
         kinase_lists_log.txt          -- every gene removed, with the reason
 
