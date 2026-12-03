@@ -12,9 +12,11 @@ offline.
     python build_kinase_lists.py KinHub.pdf
 
 KinHub's symbols are mostly current but the table predates several HGNC
-renames, and two rows have an empty HGNC cell. ALIASES below fixes both. 
+renames, and two rows have an empty HGNC cell. ALIASES below fixes both.
+
 Symbols absent from the dNdScv reference are handled downstream by 
 build_kinase_classes.py, which logs them.
+Disjointness from the Golgi classes is enforced in build_kinase_classes.py.
 
 Receptor tyrosine kinases are the TK group minus the nine non-receptor
 families. That rule reproduces the canonical set of 58 human RTKs exactly,
