@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Build genes_kinases.txt and genes_rtk.txt from the KinHub table.
+Build kinhub_parsed.csv from the KinHub table. The .txt lists written here are 
+preliminary; the final classes come from build_kinase_classes.py.
 
 KinHub (http://www.kinhub.org/kinases.html) is the Manning kinome with HGNC
 symbols attached. The site is HTTP-only and awkward to scrape, so this script
@@ -11,9 +12,9 @@ offline.
     python build_kinase_lists.py KinHub.pdf
 
 KinHub's symbols are mostly current but the table predates several HGNC
-renames, and two rows have an empty HGNC cell. ALIASES below fixes both. Any
-symbol cBioPortal cannot map is reported by fetch_cbioportal.py, so check that
-report rather than assuming this list is clean.
+renames, and two rows have an empty HGNC cell. ALIASES below fixes both. 
+Symbols absent from the dNdScv reference are handled downstream by 
+build_kinase_classes.py, which logs them.
 
 Receptor tyrosine kinases are the TK group minus the nine non-receptor
 families. That rule reproduces the canonical set of 58 human RTKs exactly,
