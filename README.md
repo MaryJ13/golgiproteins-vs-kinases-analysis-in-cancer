@@ -1,6 +1,6 @@
 # Is the glycosylation machinery under positive selection in cancer?
 
-Code and data for Figure 2 and Supplementary Figure S2 of:
+Code and data for Figure 2 and Supplementary Figure S1 of:
 
 > M. L. Maresca, R. Rizzo, F. Russo, S. Parashuraman and D. Russo
 > **Tuning, not switching: the Golgi control layer as an analogue determinant of chemoresistance.**
@@ -108,13 +108,13 @@ checked without rerunning anything.
 | `exome_globaldnds.csv` | pooled dN/dS over the whole exome |
 | `genemuts.csv` | per-gene expected counts under neutrality; the input to the power calibration |
 | `cgc_by_class.csv` | Cancer Gene Census counts by class and mechanism (Figure 2C) |
-| `power_by_gene.csv` | per-gene detection threshold against observed dN/dS (Figure S2B) |
-| `per_type_class.csv` | pooled dN/dS per class within each tumour type (Figure S2A) |
+| `power_by_gene.csv` | per-gene detection threshold against observed dN/dS (Figure S1B) |
+| `per_type_class.csv` | pooled dN/dS per class within each tumour type (Figure S1A) |
 | `per_type_genes.csv.gz` | the full per-gene dNdScv output for each of the 11 tumour types; the evidence behind "no Golgi or glycosylation gene is significant in any single type" |
 | `glycosyltransferase.txt`, `Golgi_control_layer.txt`, `kinase.txt`, `receptor_tyrosine_kinase.txt` | the four gene classes as used |
 | `golgi_lists_log.txt`, `kinase_lists_log.txt` | every symbol substitution and every gene dropped, with the reason |
 | `hypermutators.txt` | the 126 MSI and POLE tumours removed, with their substitution counts |
-| `Figure2.pdf`, `FigureS2.pdf` | the figures as the scripts produced them |
+| `Figure2.pdf`, `FigureS1.pdf` | the figures as the scripts produced them |
 
 ### `supplementary/`
 
@@ -140,7 +140,7 @@ python check_inputs.py     # verifies checksums, says what you can run
 
 ```bash
 python fig2_exome.py      # -> Figure2.pdf
-python figS2.py           # -> FigureS2.pdf
+python figS1.py           # -> FigureS1.pdf
 ```
 
 The same two figures can be drawn in R instead (needs `ggplot2` and
@@ -149,7 +149,7 @@ the other in a given working folder):
 
 ```bash
 Rscript fig2_exome.R      # -> Figure2.pdf, Figure2.png
-Rscript figS2.R           # -> FigureS2.pdf, FigureS2.png
+Rscript figS1.R           # -> FigureS1.pdf, FigureS1.png
 ```
 
 **2. Reanalyse from the filtered mutation table.** Still no downloads: this is
@@ -162,7 +162,7 @@ python assign_tumour_type.py   # -> mut_tipo.tsv, needed by per_type.R
 Rscript per_type.R             # ~90 min
 python power2.py
 python fig2_exome.py
-python figS2.py
+python figS1.py
 ```
 
 **3. Rebuild everything from the original sources.** Adds the 700 MB download
@@ -182,7 +182,7 @@ python build_source_data.py exome_gene.csv Cosmic_CancerGeneCensus_v104_GRCh37.t
 python assign_tumour_type.py
 Rscript per_type.R
 python power2.py
-python fig2_exome.py ; python figS2.py
+python fig2_exome.py ; python figS1.py
 ```
 
 Versions, install commands and per-step time and memory are in
@@ -204,7 +204,7 @@ while its code has.
 | `per_type.R` | `mut_tipo.tsv`, class lists | `per_type_*.csv` *(included)* |
 | `build_source_data.py` | `exome_gene.csv`, **COSMIC** | `Figure2_source_data.csv`, `cgc_by_class.csv` *(included)* |
 | `power2.py` | `genemuts.csv`, `exome_gene.csv` | `power_by_gene.csv` *(included)* |
-| `fig2_exome.py`, `figS2.py` | the CSVs above | the two figures |
+| `fig2_exome.py`, `figS1.py` | the CSVs above | the two figures |
 
 Everything marked *(included)* is in `results/`, so any stage can be entered
 from the middle without running what comes before it. The only stage that
