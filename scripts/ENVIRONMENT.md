@@ -25,7 +25,7 @@ pip install "pandas==3.0.5" "numpy==2.5.3" "scipy==1.18.1" \
 None of this is version-sensitive. Any pandas 2.x or 3.x, matplotlib 3.8+ and
 statsmodels 0.13+ give the same numbers and a visually identical figure; the
 Python stages were re-run on a separately built environment and reproduced
-`Figure1_source_data.csv` and `power_by_gene.csv` exactly. `check_inputs.py`
+`Figure2_source_data.csv` and `power_by_gene.csv` exactly. `check_inputs.py`
 and `assign_tumour_type.py` use only the standard library.
 
 ## R 4.3.3
