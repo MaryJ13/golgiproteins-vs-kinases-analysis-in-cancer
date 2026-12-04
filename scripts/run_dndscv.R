@@ -14,7 +14,7 @@
 # Requires: dndscv (Martincorena et al. 2017), with its bundled
 #           RefCDS_human_GRCh37_dNdScv.0.1.0.rda reference.
 #
-# Runtime ~25 min, peak memory ~5 GB.
+# Runtime ~50 min, peak memory ~6 GB.
 
 library(dndscv)
 
