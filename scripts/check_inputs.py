@@ -90,7 +90,7 @@ def main():
     rebuild = ok.get("mc3.v0.2.8.PUBLIC.maf.gz", False)
     census = ok.get("Cosmic_CancerGeneCensus_v104_GRCh37.tsv.gz", False)
 
-    print("  1. REDRAW the figures            %s" % ("YES  -> python fig2_exome.py ; python figS2.py"
+    print("  1. REDRAW the figures            %s" % ("YES  -> python fig2_exome.py ; python figS1.py"
                                                      if redraw else "no, shipped results incomplete"))
     print("  2. REANALYSE from exome_filt.tsv %s" % ("YES  -> Rscript run_dndscv.R  (~50 min, ~6 GB RAM)"
                                                      if reanalyse else "no, exome_filt.tsv missing or unverified"))
