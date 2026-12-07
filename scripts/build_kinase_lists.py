@@ -140,7 +140,7 @@ def main():
 
     # Golgi genes win: a GolgiSet gene must not also serve as a control.
     #golgi = set()
-    #for f in ("glycosyltransferases.txt", "Golgi_control_layer.txt"):
+    #for f in ("glycosyltransferase.txt", "Golgi_control_layer.txt"):
     #    p = Path(args.genedir) / f
     #    if p.exists():
     #        golgi |= {l.strip() for l in p.read_text().splitlines()
@@ -162,9 +162,9 @@ def main():
     hdr_r = (f"# Receptor tyrosine kinases: KinHub TK group minus the "
              f"non-receptor families\n"
              f"# ({', '.join(sorted(NON_RECEPTOR_TK))}).\n")
-    Path(args.genedir, "kinases.txt").write_text(
+    Path(args.genedir, "kinase_temp.txt").write_text(
         hdr_k + "\n".join(kinases) + "\n")
-    Path(args.genedir, "rtk.txt").write_text(
+    Path(args.genedir, "rtk_temp.txt").write_text(
         hdr_r + "\n".join(rtk) + "\n")
 
     import csv
@@ -175,8 +175,8 @@ def main():
                                                 r["symbol"])))
 
     print(f"\n{len(rows)} unique kinases parsed")
-    print(f"  rtk.txt      {len(rtk)}")
-    print(f"  kinases.txt  {len(kinases)}")
+    print(f"  rtk_temp.txt      {len(rtk)}")
+    print(f"  kinase_temp.txt  {len(kinases)}")
     print(f"  kinhub_parsed.csv  full table with group and family")
     if len(rtk) != 58:
         print(f"\n! {len(rtk)} RTKs, expected 58. Check the Family column in "
