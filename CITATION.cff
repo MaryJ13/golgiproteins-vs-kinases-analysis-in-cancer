@@ -19,14 +19,14 @@ authors:
     given-names: Riccardo
     affiliation: "Institute of Nanotechnology, National Research Council (CNR-NANOTEC), Lecce, Italy"
     orcid: "https://orcid.org/0000-0002-5716-9195"
-  - family-names: Di Gennaro
-    given-names: Mariagrazia
-    affiliation: "Institute of Nanotechnology, National Research Council (CNR-NANOTEC), Lecce, Italy"
-    orcid: "https://orcid.org/0009-0003-0581-1400"
   - family-names: Russo
     given-names: Francesco
     affiliation: "Institute of Endotypes in Oncology, Metabolism and Immunology “G. Salvatore” (IEOMI), National Research Council, Naples, Italy"
     orcid: "https://orcid.org/0000-0002-7017-8344"
+  - family-names: Di Gennaro
+    given-names: Mariagrazia
+    affiliation: "Institute of Nanotechnology, National Research Council (CNR-NANOTEC), Lecce, Italy"
+    orcid: "https://orcid.org/0009-0003-0581-1400"
   - family-names: Parashuraman
     given-names: Seetharaman
     affiliation: "Institute of Endotypes in Oncology, Metabolism and Immunology “G. Salvatore” (IEOMI), National Research Council, Naples, Italy"
@@ -42,10 +42,10 @@ references:
       given-names: Maria Luigia
     - family-names: Rizzo
       given-names: Riccardo
-    - family-names: Di Gennaro
-      given-names: Mariagrazia
     - family-names: Russo
       given-names: Francesco
+    - family-names: Di Gennaro
+      given-names: Mariagrazia
     - family-names: Parashuraman
       given-names: Seetharaman
     - family-names: Russo
