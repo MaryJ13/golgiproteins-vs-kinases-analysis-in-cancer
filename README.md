@@ -198,7 +198,8 @@ while its code has.
 | `extract_all.py` | the MAF | `mutations_all.tsv.gz` |
 | `filter_hypermutators.py` | that | `exome_filt.tsv` *(included)* |
 | `build_golgi_lists.py` | `GolgiSet.xlsx` | 2 class lists *(included)* |
-| `build_kinase_lists.py`, `build_kinase_classes.py` | `KinHub.pdf` | 2 class lists *(included)* |
+| `build_kinase_lists.py`,  | `KinHub.pdf` | `kinhub_parsed.csv` *(included)* |
+| `build_kinase_classes.py` | `kinhub_parsed.csv`, `exome_gene.csv`, Golgi class lists | 3 class lists *(included)* |
 | `run_dndscv.R` | `exome_filt.tsv`, class lists | `exome_gene.csv`, `exome_class_dnds.csv`, `genemuts.csv` *(included)* |
 | `assign_tumour_type.py` | `exome_filt.tsv`, `tss.tsv` | `mut_tipo.tsv` |
 | `per_type.R` | `mut_tipo.tsv`, class lists | `per_type_*.csv` *(included)* |
