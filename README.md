@@ -2,13 +2,13 @@
 
 Code and data for Figure 2 and Supplementary Figure S1 of:
 
-> M. L. Maresca, R. Rizzo, F. Russo, S. Parashuraman and D. Russo
+> M. L. Maresca, R. Rizzo, F. Russo, M. Di Gennaro, S. Parashuraman and D. Russo
 > **Tuning, not switching: the Golgi control layer as an analogue determinant of chemoresistance.**
 > *Bioscience Reports*, invited review (submitted 2026).
 
 Archived version: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24597224.svg)](https://doi.org/10.5281/zenodo.24597224)
 
-Repository authors: Maria Luigia Maresca (CNR, Naples; ORCID [0009-0006-4170-2422](https://orcid.org/0009-0006-4170-2422)), Riccardo Rizzo (CNR, Lecce; ORCID [0000-0002-5716-9195](https://orcid.org/0000-0002-5716-9195)), Francesco Russo (CNR, Naples; ORCID [0000-0002-7017-8344](https://orcid.org/0000-0002-7017-8344)), Seetharaman Parashuraman (CNR, Naples; ORCID [0000-0001-5113-4592](https://orcid.org/0000-0001-5113-4592)), Domenico Russo (CNR, Naples; ORCID [0000-0003-2171-657X](https://orcid.org/0000-0003-2171-657X))
+Repository authors: Maria Luigia Maresca (CNR, Naples; ORCID [0009-0006-4170-2422](https://orcid.org/0009-0006-4170-2422)), Riccardo Rizzo (CNR, Lecce; ORCID [0000-0002-5716-9195](https://orcid.org/0000-0002-5716-9195)), Francesco Russo (CNR, Naples; ORCID [0000-0002-7017-8344](https://orcid.org/0000-0002-7017-8344)), Mariagrazia Di Gennaro (CNR, Lecce; ORCID [0009-0003-0581-1400](https://orcid.org/0009-0003-0581-1400)), Seetharaman Parashuraman (CNR, Naples; ORCID [0000-0001-5113-4592](https://orcid.org/0000-0001-5113-4592)), Domenico Russo (CNR, Naples; ORCID [0000-0003-2171-657X](https://orcid.org/0000-0003-2171-657X))
 
 ---
 
@@ -293,7 +293,7 @@ point-mutated returns dN/dS ≈ 1 (*GOLPH3*: 1.18, q = 0.885).
 
 If you use the code or the derived data, please cite both:
 
-- **Review:** M. L. Maresca, R. Rizzo, F. Russo, S. Parashuraman and D. Russo **Tuning, not switching: the Golgi control layer as an analogue determinant of chemoresistance.**
+- **Review:** M. L. Maresca, R. Rizzo, F. Russo, M. Di Gennaro, S. Parashuraman and D. Russo **Tuning, not switching: the Golgi control layer as an analogue determinant of chemoresistance.**
 *Bioscience Reports*, invited review (submitted 2026). https://doi.org/10.XXXX/XXXXX
-- **This repository:** M. L. Maresca, R. Rizzo, F. Russo, S. Parashuraman and D. Russo (2026). *golgiproteins-vs-kinases-analysis-tcga*.
+- **This repository:** M. L. Maresca, R. Rizzo, F. Russo, M. Di Gennaro, S. Parashuraman and D. Russo (2026). *golgiproteins-vs-kinases-analysis-tcga*.
   Zenodo. https://doi.org/10.5281/zenodo.24597224
