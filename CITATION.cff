@@ -13,23 +13,27 @@ date-released: 2026-11-25
 authors:
   - family-names: Maresca
     given-names: Maria Luigia
-    affiliation: "Consiglio Nazionale delle Ricerche, Naples, Italy"
+    affiliation: "Institute of Endotypes in Oncology, Metabolism and Immunology “G. Salvatore” (IEOMI), National Research Council, Naples, Italy"
     orcid: "https://orcid.org/0009-0006-4170-2422"
   - family-names: Rizzo
     given-names: Riccardo
-    affiliation: "Consiglio Nazionale delle Ricerche, Lecce, Italy"
+    affiliation: "Institute of Nanotechnology, National Research Council (CNR-NANOTEC), Lecce, Italy"
     orcid: "https://orcid.org/0000-0002-5716-9195"
+  - family-names: Di Gennaro
+    given-names: Mariagrazia
+    affiliation: "Institute of Nanotechnology, National Research Council (CNR-NANOTEC), Lecce, Italy"
+    orcid: "https://orcid.org/0009-0003-0581-1400"
   - family-names: Russo
     given-names: Francesco
-    affiliation: "Consiglio Nazionale delle Ricerche, Naples, Italy"
+    affiliation: "Institute of Endotypes in Oncology, Metabolism and Immunology “G. Salvatore” (IEOMI), National Research Council, Naples, Italy"
     orcid: "https://orcid.org/0000-0002-7017-8344"
   - family-names: Parashuraman
     given-names: Seetharaman
-    affiliation: "Consiglio Nazionale delle Ricerche, Naples, Italy"
+    affiliation: "Institute of Endotypes in Oncology, Metabolism and Immunology “G. Salvatore” (IEOMI), National Research Council, Naples, Italy"
     orcid: "https://orcid.org/0000-0001-5113-4592"
   - family-names: Russo
     given-names: Domenico
-    affiliation: "Consiglio Nazionale delle Ricerche, Naples, Italy"
+    affiliation: "Institute of Endotypes in Oncology, Metabolism and Immunology “G. Salvatore” (IEOMI), National Research Council, Naples, Italy"
     orcid: "https://orcid.org/0000-0003-2171-657X"
 references:
   - type: article
@@ -38,6 +42,8 @@ references:
       given-names: Maria Luigia
     - family-names: Rizzo
       given-names: Riccardo
+    - family-names: Di Gennaro
+      given-names: Mariagrazia
     - family-names: Russo
       given-names: Francesco
     - family-names: Parashuraman
